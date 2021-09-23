@@ -5,3 +5,4 @@
 ## 공부 기록
 
 - [1장 도메인 모델링](https://github.com/digiry/code/wiki/2021-09-22-memo_chapter1)
+- [2장 저장소 패턴](https://github.com/digiry/code/wiki/2021-09-22-memo_chapter2)
